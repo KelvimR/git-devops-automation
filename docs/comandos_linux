@@ -1,0 +1,10 @@
+#Comandos linux
+
+##Verificar o que tem dentro de um arquivo, usamos os comandos:
+- cat   = cat exemplo.txt
+- less  = less exemplo.txt
+- head  = head -n l exemplo.txt
+- tail  = tail -n exemplo.txt
+
+
+
